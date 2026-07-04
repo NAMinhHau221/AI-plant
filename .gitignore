@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+.venv311/
+venv/
+
+# Dataset
+dataset/*.zip
+*.zip
+
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+.ipynb_checkpoints/
